@@ -290,6 +290,38 @@ window.PANI_FROTKA_PRODUCTS = {
       {
         "image": "zdjecia-produktow/torby/DSC_6431.webp",
         "title": "Kolorowe konfetti"
+      },
+      {
+        "image": "zdjecia-produktow/torby/Koteczek.webp",
+        "title": "Koteczek"
+      },
+      {
+        "image": "zdjecia-produktow/torby/Neonowy-psiak.webp",
+        "title": "Neonowy psiak"
+      },
+      {
+        "image": "zdjecia-produktow/torby/Leniwiec.webp",
+        "title": "Leniwiec"
+      },
+      {
+        "image": "zdjecia-produktow/torby/Spojrzenie.webp",
+        "title": "Spojrzenie"
+      },
+      {
+        "image": "zdjecia-produktow/torby/Dziewczynka-z-kwiatami.webp",
+        "title": "Dziewczynka z kwiatami"
+      },
+      {
+        "image": "zdjecia-produktow/torby/Dama-Latino.webp",
+        "title": "Dama Latino"
+      },
+      {
+        "image": "zdjecia-produktow/torby/Golden.webp",
+        "title": "Golden"
+      },
+      {
+        "image": "zdjecia-produktow/torby/Rozowe-okulary.webp",
+        "title": "Różowe okulary"
       }
     ],
     "Afrykański styl": [
